@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+    <nav class="navbar">
+       <div class="logo">
+    <a href="index.html">
+        <div class="logo-icon">H</div>
+        <span>HelpHub</span>
+    </a>
+</div>
+        <ul class="nav-links">
+            <li><a href="/dashboard.html">Dashboard</a></li>
+            <li><a href="/messages.html">Messages</a></li>
+            <li class="active"><a href="/profile.html">Profile</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <header class="profile-hero">
+            <p class="breadcrumb">PROFILE</p>
+            <h1>Ayesha Khan</h1>
+            <p class="subtext">Both • Karachi</p>
+        </header>
+
+        <div class="profile-grid">
+            <section class="reputation-card">
+                <p class="label">PUBLIC PROFILE</p>
+                <h2>Skills and reputation</h2>
+
+                <div class="metric-row">
+                    <span>Trust score</span>
+                    <span class="value">100%</span>
+                </div>
+                <div class="metric-row">
+                    <span>Contributions</span>
+                    <span class="value">35</span>
+                </div>
+
+                <div class="tag-section">
+                    <p class="tag-label">Skills</p>
+                    <div class="tags">
+                        <span class="tag skill">Figma</span>
+                        <span class="tag skill">UI/UX</span>
+                        <span class="tag skill">HTML/CSS</span>
+                        <span class="tag skill">Career Guidance</span>
+                    </div>
+                </div>
+
+                <div class="tag-section">
+                    <p class="tag-label">Badges</p>
+                    <div class="tags">
+                        <span class="tag badge">Design Ally</span>
+                        <span class="tag badge">Fast Responder</span>
+                        <span class="tag badge">Top Mentor</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="edit-card">
+                <p class="label">EDIT PROFILE</p>
+                <h2>Update your identity</h2>
+
+                <form>
+                    <div class="input-row">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" value="Ayesha Khan">
+                        </div>
+                        <div class="form-group">
+                            <label>Location</label>
+                            <input type="text" value="Karachi">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Skills</label>
+                        <input type="text" value="Figma, UI/UX, HTML/CSS, Career Guidance">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Interests</label>
+                        <input type="text" value="Hackathons, UI/UX, Community Building">
+                    </div>
+
+                    <button type="submit" class="btn-save">Save profile</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+</body>
+</html>

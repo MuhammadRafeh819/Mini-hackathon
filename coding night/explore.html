@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore</title>
+    <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+    <nav class="navbar">
+         <div class="logo">
+    <a href="index.html">
+        <div class="logo-icon">H</div>
+        <span>HelpHub</span>
+    </a>
+</div>
+        <ul class="nav-links">
+            <li><a href="/dashboard.html">Dashboard</a></li>
+            <li class="active"><a href="/explore.html">Explore</a></li>
+            <li><a href="/dashboard.html">Leaderboard</a></li>
+            <li><a href="/notifications.html">Notifications</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <header class="hero">
+            <p class="breadcrumb">EXPLORE / FEED</p>
+            <h1>Browse help requests with filterable community context.</h1>
+            <p class="subtext">Filter by category, urgency, skills, and location to surface the best matches.</p>
+        </header>
+
+        <div class="layout-grid">
+            <aside class="sidebar">
+                <p class="filter-label">FILTERS</p>
+                <h2>Refine the feed</h2>
+
+                <div class="filter-group">
+                    <label>Category</label>
+                    <select><option>All categories</option></select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Urgency</label>
+                    <select><option>All urgency levels</option></select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Skills</label>
+                    <textarea placeholder="React, Figma, Git/GitHub"></textarea>
+                </div>
+
+                <div class="filter-group">
+                    <label>Location</label>
+                    <textarea placeholder="Karachi, Lahore, Remote"></textarea>
+                </div>
+            </aside>
+
+            <section class="feed">
+                <div class="card">
+                    <div class="card-header">
+                        <span class="badge web">Web Development</span>
+                        <span class="badge urgency-high">High</span>
+                        <span class="badge status-solved">Solved</span>
+                    </div>
+                    <h3>Need help making my portfolio responsive before demo day</h3>
+                    <p class="description">My HTML/CSS portfolio breaks on tablets and I need layout guidance before tomorrow evening.</p>
+                    
+                    <div class="skill-tags">
+                        <span>HTML/CSS</span>
+                        <span>Responsive</span>
+                        <span>Portfolio</span>
+                    </div>
+
+                    <div class="card-footer">
+                        <div class="user-info">
+                            <strong>Sara Noor</strong>
+                            <p>Karachi • 1 helper interested</p>
+                        </div>
+                        <button class="btn-details">Open details</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <span class="badge design">Design</span>
+                        <span class="badge urgency-medium">Medium</span>
+                        <span class="badge status-open">Open</span>
+                    </div>
+                    <h3>Looking for Figma feedback on a volunteer event poster</h3>
+                    <p class="description">I have a draft poster for a campus community event and want sharper hierarchy, spacing, and CTA copy.</p>
+                    
+                    <div class="skill-tags">
+                        <span>Figma</span>
+                        <span>Poster</span>
+                        <span>Design Review</span>
+                    </div>
+
+                    <div class="card-footer">
+                        <div class="user-info">
+                            <strong>Ayesha Khan</strong>
+                            <p>Lahore • 1 helper interested</p>
+                        </div>
+                        <button class="btn-details">Open details</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
